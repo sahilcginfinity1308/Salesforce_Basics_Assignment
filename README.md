@@ -163,7 +163,6 @@ All screenshots are located in the [`screenshots/`](screenshots/) folder:
 | [Screenshot 2026-07-01 151926.png](screenshots/Screenshot%202026-07-01%20151926.png) | Page layout assignment to profiles |
 | [Screenshot 2026-07-01 151951.png](screenshots/Screenshot%202026-07-01%20151951.png) | Student layout preview |
 | [Screenshot 2026-07-01 152524.png](screenshots/Screenshot%202026-07-01%20152524.png) | Compact layout configuration |
-| [Screenshot 2026-07-01 163729.png](screenshots/Screenshot%202026-07-01%20163729.png) | Quiz result (93% — Passed) |
 
 ---
 
